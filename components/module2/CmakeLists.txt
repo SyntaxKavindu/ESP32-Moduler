@@ -1,0 +1,5 @@
+idf_component_register(
+    SRCS "Module2.cpp"
+    INCLUDE_DIRS "."
+    REQUIRES module_common
+)
